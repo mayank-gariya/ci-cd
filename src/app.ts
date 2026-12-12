@@ -9,6 +9,7 @@ app.get('/', (_request, response) => {
     <h1>CI/CD Lab</h1>
     <h1>hello world</h1>
     <p>The application is running.</p>
+    <p>Ok now we are deploying with ci and cd</p>
     <p>Version ${version}</p>
   `);
 });
